@@ -1,0 +1,198 @@
+@import url("components/container.css");
+
+/* ---- RESET & BASE ---- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Nunito", sans-serif;
+  color: #333;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: "Bebas Neue", cursive;
+  letter-spacing: 2px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+/* ---- NAVBAR ---- */
+nav {
+  background-color: #1a1a2e;
+  padding: 18px 0;
+}
+
+nav .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav .logo {
+  color: #f5a623;
+  font-family: "Bebas Neue", cursive;
+  font-size: 26px;
+  letter-spacing: 3px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+nav ul li a {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+nav ul li a:hover {
+  color: #f5a623;
+}
+
+nav ul li a.btn-join {
+  background-color: #f5a623;
+  color: #1a1a2e;
+  padding: 10px 22px;
+  border-radius: 25px;
+  font-weight: 700;
+}
+
+nav ul li a.btn-join:hover {
+  background-color: #e09415;
+}
+
+/* ---- BANNER ---- */
+#banner {
+  background-image: linear-gradient(rgba(26,26,46,0.65), rgba(26,26,46,0.65)),
+    url("https://images.unsplash.com/photo-1547347298-4074fc3086f0?w=1600");
+  background-size: cover;
+  background-position: center;
+  padding: 200px 0;
+  text-align: center;
+  color: #fff;
+}
+
+#banner h1 {
+  font-size: 80px;
+  margin-bottom: 20px;
+  line-height: 1;
+  color: #fff;
+}
+
+#banner h1 span {
+  color: #f5a623;
+}
+
+#banner p {
+  font-size: 22px;
+  margin-bottom: 40px;
+  font-weight: 300;
+  color: #ddd;
+}
+
+.btn {
+  background-color: #f5a623;
+  color: #1a1a2e;
+  padding: 16px 45px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #e09415;
+  transform: scale(1.05);
+}
+
+/* ---- TEAMS ---- */
+#teams {
+  padding: 80px 0;
+  text-align: center;
+  background-color: #f4f4f4;
+}
+
+#teams h2 {
+  font-size: 48px;
+  margin-bottom: 10px;
+  color: #1a1a2e;
+}
+
+#teams .subtitle {
+  font-size: 17px;
+  color: #777;
+  margin-bottom: 50px;
+}
+
+.teams-grid {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.team {
+  flex: 1;
+}
+
+.team img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.team img:hover {
+  transform: scale(1.04);
+}
+
+.team h3 {
+  margin-top: 15px;
+  font-size: 26px;
+  color: #1a1a2e;
+}
+
+/* ---- JOIN ---- */
+#join-form {
+  padding: 100px 0;
+  text-align: center;
+  background-color: #1a1a2e;
+  color: #fff;
+}
+
+#join-form h2 {
+  font-size: 56px;
+  margin-bottom: 15px;
+  color: #f5a623;
+}
+
+#join-form p {
+  font-size: 19px;
+  font-weight: 300;
+  color: #ccc;
+  margin-bottom: 35px;
+}
+
+/* ---- FOOTER ---- */
+footer {
+  background-color: #0f0f1a;
+  color: #666;
+  text-align: center;
+  padding: 22px 0;
+  font-size: 13px;
+}
